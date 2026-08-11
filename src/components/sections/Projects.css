@@ -1,0 +1,53 @@
+.projects {
+  background-color: var(--color-bg-alt);
+}
+
+.projects__section-label {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-accent);
+  letter-spacing: var(--letter-spacing-wide);
+  text-transform: uppercase;
+  margin-bottom: var(--space-3);
+  max-width: none;
+}
+
+/* ── Filtros ─────────────────────────────────────────────── */
+.projects__filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-bottom: var(--space-10);
+  padding: var(--space-4);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+}
+
+/* ── Grid ────────────────────────────────────────────────── */
+.projects__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: var(--space-6);
+}
+
+@media (max-width: 400px) {
+  .projects__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ── Estado vazio ─────────────────────────────────────────── */
+.projects__empty {
+  text-align: center;
+  color: var(--color-text-muted);
+  padding: var(--space-16);
+  max-width: none;
+}
+
+.projects__empty strong {
+  color: var(--color-accent);
+}

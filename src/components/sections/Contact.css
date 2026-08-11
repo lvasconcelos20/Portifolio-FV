@@ -1,0 +1,173 @@
+.contact {
+  background-color: var(--color-bg-alt);
+}
+
+.contact__section-label {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-accent);
+  letter-spacing: var(--letter-spacing-wide);
+  text-transform: uppercase;
+  margin-bottom: var(--space-3);
+  max-width: none;
+}
+
+/* ── Layout ──────────────────────────────────────────────── */
+.contact__layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-8);
+  align-items: start;
+}
+
+@media (max-width: 860px) {
+  .contact__layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ── Lista de contatos ────────────────────────────────────── */
+.contact__list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* ── Card de contato ──────────────────────────────────────── */
+.contact__card {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  padding: var(--space-5);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  text-decoration: none;
+  color: var(--color-text);
+  transition: border-color var(--transition-fast),
+              box-shadow var(--transition-fast),
+              background-color var(--transition-fast);
+}
+
+.contact__card:hover {
+  border-color: var(--color-accent);
+  box-shadow: var(--shadow-card);
+  background-color: var(--color-surface-hover);
+}
+
+.contact__card:focus-visible {
+  outline: var(--focus-ring-width) solid var(--color-border-focus);
+  outline-offset: var(--focus-ring-offset);
+}
+
+.contact__card-icon-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  background-color: var(--color-accent-subtle);
+  color: var(--color-accent);
+  border-radius: var(--radius-md);
+  flex-shrink: 0;
+  transition: background-color var(--transition-fast);
+}
+
+.contact__card:hover .contact__card-icon-wrapper {
+  background-color: var(--color-accent);
+  color: var(--color-accent-text);
+}
+
+.contact__card-content {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex-grow: 1;
+  min-width: 0;
+}
+
+.contact__card-label {
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text-subtle);
+  letter-spacing: var(--letter-spacing-wide);
+  text-transform: uppercase;
+}
+
+.contact__card-value {
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.contact__card-desc {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+}
+
+.contact__card-arrow {
+  font-size: var(--font-size-lg);
+  color: var(--color-text-subtle);
+  flex-shrink: 0;
+  transition: transform var(--transition-fast), color var(--transition-fast);
+}
+
+.contact__card:hover .contact__card-arrow {
+  transform: translateX(4px);
+  color: var(--color-accent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .contact__card:hover .contact__card-arrow {
+    transform: none;
+  }
+}
+
+/* ── CTA Box ─────────────────────────────────────────────── */
+.contact__cta {
+  position: sticky;
+  top: 80px;
+}
+
+.contact__cta-inner {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  padding: var(--space-8);
+  background: linear-gradient(
+    135deg,
+    var(--color-accent-subtle) 0%,
+    var(--color-surface) 100%
+  );
+  border: 1px solid var(--color-accent);
+  border-radius: var(--radius-xl);
+}
+
+.contact__cta-title {
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
+  line-height: var(--line-height-tight);
+}
+
+.contact__cta-text {
+  font-size: var(--font-size-base);
+  color: var(--color-text-muted);
+  line-height: var(--line-height-loose);
+  max-width: 40ch;
+}
+
+@media (max-width: 860px) {
+  .contact__cta {
+    position: static;
+  }
+}

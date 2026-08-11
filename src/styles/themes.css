@@ -1,0 +1,59 @@
+/* ==========================================================
+   TEMAS — Claro, Escuro e Alto Contraste
+   Design Neurodivergente: sem branco/preto puro nos temas principais
+   ========================================================== */
+
+/* ── Tema Claro (padrão) ─────────────────────────────────── */
+[data-theme="light"] {
+  --color-bg:           #F4F4F8;
+  --color-bg-alt:       #ECEDF5;
+  --color-surface:      #FFFFFF;
+  --color-surface-hover: #F0F0F8;
+  --color-border:       #D4D4E4;
+  --color-border-focus: #5B4FCF;
+
+  --color-text:         #1A1A2E;
+  --color-text-muted:   #52527A;
+  --color-text-subtle:  #7878A0;
+
+  --color-accent:       #5B4FCF;
+  --color-accent-hover: #4338A8;
+  --color-accent-text:  #FFFFFF;
+  --color-accent-subtle: #EDE9FF;
+
+  --color-success:      #1A6B3A;
+  --color-warning:      #7A4A00;
+  --color-error:        #8B1A1A;
+
+  --shadow-card: 0 2px 8px rgb(91 79 207 / 0.08), 0 1px 3px rgb(0 0 0 / 0.06);
+  --shadow-card-hover: 0 8px 24px rgb(91 79 207 / 0.16), 0 4px 8px rgb(0 0 0 / 0.08);
+}
+
+/* ── Tema Escuro ─────────────────────────────────────────── */
+[data-theme="dark"] {
+  --color-bg:           #0F0F1A;
+  --color-bg-alt:       #15152A;
+  --color-surface:      #1C1C32;
+  --color-surface-hover: #22223A;
+  --color-border:       #2E2E50;
+  --color-border-focus: #8B7FE8;
+
+  --color-text:         #E8E8F4;
+  --color-text-muted:   #9898C0;
+  --color-text-subtle:  #6868A0;
+
+  --color-accent:       #8B7FE8;
+  --color-accent-hover: #A090F0;
+  --color-accent-text:  #0F0F1A;
+  --color-accent-subtle: #1E1B40;
+
+  --color-success:      #4ADE80;
+  --color-warning:      #FBD96A;
+  --color-error:        #FC8181;
+
+  --shadow-card: 0 2px 8px rgb(0 0 0 / 0.3), 0 1px 3px rgb(0 0 0 / 0.4);
+  --shadow-card-hover: 0 8px 24px rgb(139 127 232 / 0.2), 0 4px 8px rgb(0 0 0 / 0.4);
+}
+
+/* ── Alto Contraste ─────────────────────────────────────── */
+/* High-contrast theme removed — site supports only light and dark */

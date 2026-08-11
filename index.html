@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+    <!-- SEO -->
+    <title>Felipe — Desenvolvedor | Portfólio</title>
+    <meta
+      name="description"
+      content="Portfólio de Felipe, desenvolvedor full-stack especializado em backend. Veja meus projetos e entre em contato."
+    />
+    <meta name="keywords" content="desenvolvedor, full-stack, backend, portfólio, web developer" />
+    <meta name="author" content="Felipe" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Dev Felipe — Desenvolvedor fullstack" />
+    <meta
+      property="og:description"
+      content="Portfólio de Felipe, desenvolvedor full-stack especializado em backend."
+    />
+    <meta property="og:url" content="https://devfelipe.vercel.app" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Preconnect para Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <!-- Aplica tema antes do React montar (evita flash de tema errado) -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('portfolio-theme');
+          var valid = ['light', 'dark'];
+          if (saved && valid.includes(saved)) {
+            document.documentElement.setAttribute('data-theme', saved);
+          } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+            document.documentElement.setAttribute('data-theme', 'dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

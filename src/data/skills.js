@@ -1,0 +1,55 @@
+export const skills = [
+  {
+    category: 'Back-end',
+    icon: '⚙️',
+    items: [
+      'PHP (10 meses de experiência)',
+      'Node.js',
+      'FastAPI',
+      'Express',
+      'REST APIs',
+      'SQL',
+      'PostgreSQL',
+      'Oracle',
+      'Prisma ORM',
+      'Docker',
+    ],
+  },
+  {
+    category: 'Front-end',
+    icon: '🎨',
+    items: [
+      'React',
+      'Next.js',
+      'React Native',
+      'TypeScript',
+      'JavaScript (ES6+)',
+      'HTML5 Semântico',
+      'CSS3 / Tailwind / Styled Components',
+      'MUI / Component Library',
+      'Acessibilidade (WCAG)',
+    ],
+  },
+  {
+    category: 'Ferramentas & Infra',
+    icon: '🛠️',
+    items: [
+      'Git / GitHub / GitLab',
+      'Docker',
+      'CI/CD',
+      'DBeaver',
+      'Vercel',
+    ],
+  },
+  {
+    category: 'Práticas',
+    icon: '✨',
+    items: [
+      'Testes',
+      'Performance',
+      'Acessibilidade',
+      'Clean Code',
+      'Code Review',
+    ],
+  },
+];

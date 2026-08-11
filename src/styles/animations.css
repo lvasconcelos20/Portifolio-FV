@@ -1,0 +1,116 @@
+/* ==========================================================
+   ANIMAÇÕES — Com respeito total a prefers-reduced-motion
+   ========================================================== */
+
+/* Keyframes só existem, mas NÃO são aplicados por padrão */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.5; }
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+@keyframes shimmer {
+  0%   { background-position: -200% 0; }
+  100% { background-position:  200% 0; }
+}
+
+/* ── Classes de animação — SOMENTE com motion OK ──────────── */
+@media (prefers-reduced-motion: no-preference) {
+  .animate-fade-in {
+    animation: fadeIn var(--transition-normal) ease both;
+  }
+
+  .animate-fade-in-up {
+    animation: fadeInUp var(--transition-slow) ease both;
+  }
+
+  .animate-fade-in-up-delay-1 {
+    animation: fadeInUp var(--transition-slow) 100ms ease both;
+  }
+
+  .animate-fade-in-up-delay-2 {
+    animation: fadeInUp var(--transition-slow) 200ms ease both;
+  }
+
+  .animate-fade-in-up-delay-3 {
+    animation: fadeInUp var(--transition-slow) 300ms ease both;
+  }
+
+  .animate-slide-in-left {
+    animation: slideInLeft var(--transition-normal) ease both;
+  }
+
+  .animate-spin {
+    animation: spin 1s linear infinite;
+  }
+
+  .animate-pulse {
+    animation: pulse 2s ease-in-out infinite;
+  }
+
+  /* Shimmer skeleton loader */
+  .skeleton {
+    background: linear-gradient(
+      90deg,
+      var(--color-surface) 25%,
+      var(--color-surface-hover) 50%,
+      var(--color-surface) 75%
+    );
+    background-size: 200% 100%;
+    animation: shimmer 1.5s infinite;
+  }
+}
+
+/* Fallback: sem motion — estático */
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-in,
+  .animate-fade-in-up,
+  .animate-fade-in-up-delay-1,
+  .animate-fade-in-up-delay-2,
+  .animate-fade-in-up-delay-3,
+  .animate-slide-in-left {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+
+  .animate-spin {
+    animation: none;
+  }
+
+  .skeleton {
+    animation: none;
+    background: var(--color-surface-hover);
+  }
+}

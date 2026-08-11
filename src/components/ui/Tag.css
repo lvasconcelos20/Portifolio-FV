@@ -1,0 +1,42 @@
+.tag {
+  display: inline-flex;
+  align-items: center;
+  padding: var(--space-1) var(--space-3);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-semibold);
+  font-family: var(--font-mono);
+  letter-spacing: var(--letter-spacing-wide);
+  color: var(--color-accent);
+  background-color: var(--color-accent-subtle);
+  border: 1px solid transparent;
+  border-radius: var(--radius-full);
+  white-space: nowrap;
+  transition: background-color var(--transition-fast),
+              color var(--transition-fast),
+              border-color var(--transition-fast);
+}
+
+.tag--active {
+  background-color: var(--color-accent);
+  color: var(--color-accent-text);
+}
+
+/* Tag interativa (filtro) */
+.tag--interactive {
+  cursor: pointer;
+  min-height: var(--touch-target-min);
+  padding-inline: var(--space-4);
+  font-size: var(--font-size-sm);
+  font-family: var(--font-sans);
+}
+
+.tag--interactive:hover:not(.tag--active) {
+  background-color: var(--color-accent-subtle);
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}
+
+.tag--interactive:focus-visible {
+  outline: var(--focus-ring-width) solid var(--color-border-focus);
+  outline-offset: var(--focus-ring-offset);
+}

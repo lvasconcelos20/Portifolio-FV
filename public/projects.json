@@ -1,0 +1,56 @@
+[
+  {
+    "id": "todo-list-app",
+    "titulo": "To-Do App com FastAPI e React",
+    "descricao": "Este é um aplicativo de To-Do que permite aos usuários criar, gerenciar e concluir tarefas. O sistema foi desenvolvido com backend em FastAPI e frontend em React, proporcionando uma interface moderna e responsiva. Inclui autenticação com JWT, modal de criação de tarefas, identificação do usuário e um gráfico de progresso com Chart.js, além de validação de formulários com TypeScript e styled-components.",
+    "tags_tecnologias": ["FastAPI", "React", "TypeScript", "Styled-components", "Chart.js", "SQLite", "Tortoise ORM", "JWT"],
+    "link_github": "https://github.com/lvasconcelos20/todo-FastApi",
+    "link_deploy": "",
+    "data_criacao": "2024-03-10",
+    "relevancia": 1
+  },
+
+  {
+    "id": "news-dashboard",
+    "titulo": "News Reader & Dashboard",
+    "descricao": "Leitor de notícias com painel analítico. Back-end em FastAPI para ingestão e normalização de fontes RSS/JSON; front-end em React com filtros, buscas e gráficos interativos para análise de tópicos e tendências.",
+    "tags_tecnologias": ["React", "FastAPI", "Python", "Recharts", "Docker"],
+    "link_github": "https://github.com/lvasconcelos20/api-new.git",
+    "link_deploy": "",
+    "data_criacao": "2025-01-20",
+    "relevancia": 2
+  },
+
+  {
+    "id": "data-lake-challenge",
+    "titulo": "Data Lake Challenge (FastAPI)",
+    "descricao": "Projeto do desafio Data Lake: pipelines de ingestão, transformação (ETL) e exposição de dados via API. Implementado com FastAPI, processamento em Python, armazenamento relacional e containerização com Docker — endpoints para consumo analítico.",
+    "tags_tecnologias": ["FastAPI", "Python", "Docker", "PostgreSQL"],
+    "link_github": "https://github.com/lvasconcelos20/data-lake.git",
+    "link_deploy": "",
+    "data_criacao": "2025-06-15",
+    "relevancia": 3
+  }
+,
+  {
+    "id": "shopping-list",
+    "titulo": "Shopping List (Web + Mobile)",
+    "descricao": "Aplicação web e mobile para gerenciar listas de compras. Backend em Node.js com Express e Prisma; APIs documentadas com Swagger; frontends nativo com React Native/Expo e web com Next.js + MUI/Tailwind. Foco em autenticação, validação (Zod), logging (Winston) e práticas de segurança (Helmet, CORS).",
+    "tags_tecnologias": ["Node.js", "Express", "Prisma", "TypeScript", "React Native", "Expo", "Next.js", "React", "MUI", "TailwindCSS", "Zod", "Winston"],
+    "link_github": "https://github.com/lvasconcelos20/shopping_list",
+    "link_deploy": "",
+    "data_criacao": "2025-09-01",
+    "relevancia": 4
+  }
+,
+  {
+    "id": "tasksphere",
+    "titulo": "TaskSphere — Gestão Colaborativa de Projetos",
+    "descricao": "Aplicação web para gestão colaborativa de projetos e tarefas. Desenvolvida com Next.js, TypeScript e Firebase; foco em autenticação, controle de acesso e boas práticas de frontend. Inclui formulários com React Hook Form + Zod, sugestões de colaboradores via API externa e UI responsiva com TailwindCSS.",
+    "tags_tecnologias": ["Next.js", "TypeScript", "Firebase", "React Hook Form", "Zod", "React Query", "TailwindCSS"],
+    "link_github": "https://github.com/lvasconcelos20/task-project",
+    "link_deploy": "",
+    "data_criacao": "2025-07-10",
+    "relevancia": 5
+  }
+]
