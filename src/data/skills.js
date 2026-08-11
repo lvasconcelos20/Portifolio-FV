@@ -4,6 +4,7 @@ export const skills = [
     icon: '⚙️',
     items: [
       'PHP (10 meses de experiência)',
+      'Python',
       'Node.js',
       'FastAPI',
       'Express',

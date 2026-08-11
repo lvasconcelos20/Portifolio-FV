@@ -27,7 +27,7 @@ export function Hero() {
         {/* Avatar */}
         <div className="hero__avatar-wrapper animate-fade-in">
           <img
-            src="/avatar.png"
+            src="/avatar.jpeg"
             alt="Ilustração do Dev Felipe — desenvolvedor"
             className="hero__avatar"
             width={180}
