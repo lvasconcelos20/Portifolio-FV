@@ -5,17 +5,14 @@ const THEMES = ['light', 'dark'];
 
 /**
  * Hook de gerenciamento de tema
- * - Inicializa respeitando prefers-color-scheme
- * - Persiste no localStorage
- * - Aplica data-theme no <html>
  */
 export function useTheme() {
   const [theme, setTheme] = useState(() => {
-    // 1. Tenta carregar do localStorage
+    
     const saved = localStorage.getItem(THEME_KEY);
     if (saved && THEMES.includes(saved)) return saved;
 
-    // 2. Detecta preferência do sistema
+   
     if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
       return 'dark';
     }

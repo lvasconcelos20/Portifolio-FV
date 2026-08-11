@@ -1,9 +1,6 @@
 import './LoadingSpinner.css';
 
-/**
- * LoadingSpinner — Feedback visual acessível durante carregamento
- * aria-live="polite" anuncia o estado para screen readers
- */
+
 export function LoadingSpinner({ message = 'Carregando projetos...' }) {
   return (
     <div

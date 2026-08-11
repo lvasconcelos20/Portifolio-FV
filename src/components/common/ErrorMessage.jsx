@@ -4,7 +4,6 @@ import './ErrorMessage.css';
 
 /**
  * ErrorMessage — Componente de erro acessível
- * role="alert" anuncia imediatamente para screen readers
  */
 export function ErrorMessage({ message, onRetry }) {
   return (

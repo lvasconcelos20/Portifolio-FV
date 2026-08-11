@@ -2,10 +2,6 @@ import { skills } from '../../data/skills';
 import { User } from 'lucide-react';
 import './About.css';
 
-/**
- * About — Seção Sobre + Habilidades
- * Apresentação pessoal + competências técnicas organizadas por categoria
- */
 export function About() {
   return (
     <section
@@ -36,7 +32,7 @@ export function About() {
               servidor e entregando experiências de usuário coerentes.
             </p>
             <p>
-              Atualmente trabalho com <strong>PHP</strong> 
+              Atualmente trabalho com <strong>  PHP</strong> 
               em projetos de backend; porém tenho também experiência com Node.js,
               FastAPI (Python), PostgreSQL, Oracle e Docker.
             </p>
